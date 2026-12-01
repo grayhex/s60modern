@@ -14,7 +14,7 @@ COPY symport/web_assets/ /src/symport/web_assets/
 COPY symport/phone/device_models.json /src/symport/phone/device_models.json
 RUN npm run build
 
-FROM python:3.14-slim-trixie AS runtime
+FROM python:3.15-slim-trixie AS runtime
 
 ARG VERSION=dev
 ARG REVISION=unknown
